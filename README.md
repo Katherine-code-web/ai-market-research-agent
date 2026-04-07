@@ -4,6 +4,8 @@ A multi-agent AI system that generates comprehensive market research reports. Th
 
 Built with LangChain + Claude API + Streamlit.
 
+**[Live Demo](https://ai-market-research-agent-7kemqnzvv8gyax33wtjmws.streamlit.app/)**
+
 ---
 
 ## The Problem
